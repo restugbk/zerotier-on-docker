@@ -362,9 +362,9 @@ print_header() {
     echo -e "   ${C_CYAN}════════════════════════════════════════════${C_RESET}"
     echo ""
     local dstat
-    if docker_ok; then dstat="${C_BGREEN}● jalan${C_RESET}"; else dstat="${C_RED}○ belum / gak jalan${C_RESET}"; fi
+    if docker_ok; then dstat="${C_BGREEN}● Docker Terinstall${C_RESET}"; else dstat="${C_RED}○ Docker Belum Terinstall${C_RESET}"; fi
     local sstat
-    [ -f "$COMPOSE_FILE" ] && sstat="${C_BGREEN}● terinstall${C_RESET}" || sstat="${C_RED}○ belum${C_RESET}"
+    [ -f "$COMPOSE_FILE" ] && sstat="${C_BGREEN}● Sudah Terinstall${C_RESET}" || sstat="${C_RED}○ Belum Terinstall${C_RESET}"
     echo -e "   ${C_YELLOW}OS    ${C_RESET} ${C_GRAY}:${C_RESET} ${C_BOLD}${OS_NAME}${C_RESET}"
     echo -e "   ${C_YELLOW}Docker${C_RESET} ${C_GRAY}:${C_RESET} ${dstat}"
     echo -e "   ${C_YELLOW}Stack ${C_RESET} ${C_GRAY}:${C_RESET} ${sstat}"
